@@ -6,9 +6,11 @@ A simple graphical user interface for downloading YouTube videos, built with Pyt
 
 - Download YouTube videos in various qualities (Best, 480p, 360p)
 - Extract audio only (MP3)
-- Modern dark-themed GUI
+- Modern dark/light theme toggle
+- Multi-language support (English & Arabic)
 - Progress tracking with speed and ETA
 - Custom save location
+- About Us section with developer information
 
 ## Requirements
 
@@ -76,8 +78,32 @@ python youtube_downloader.py
 3. Optionally change the save location
 4. Click "Download"
 
+## New Features
+
+### Theme Toggle
+Switch between Dark and Light modes using the theme selector at the top of the window.
+
+### Language Support
+Toggle between English and Arabic using the language selector. The entire UI updates dynamically including:
+- All labels and buttons
+- Dialog messages
+- Status messages
+- About Us section
+
+### About Us
+Click the "About Us" button to view developer information and links to:
+- Medo Hamdani: [medohamdani.github.io](https://medohamdani.github.io)
+- BizMapper: [bizmapper.github.io](https://bizmapper.github.io)
+
 ## Notes
 
 - The application will warn you if ffmpeg or a JS runtime is not found
 - Downloads are saved to `~/Downloads` by default
 - Playlist downloads are disabled (single videos only)
+
+## Credits
+
+**Developed & Designed by Medo Hamdani | BizMapper**
+
+- Website: [medohamdani.github.io](https://medohamdani.github.io)
+- BizMapper: [bizmapper.github.io](https://bizmapper.github.io)
